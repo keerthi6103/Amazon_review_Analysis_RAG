@@ -1,4 +1,4 @@
-# 🛍️ Amazon Reviews RAG Chatbot
+# Amazon Reviews RAG Chatbot
 
 This project is a Retrieval-Augmented Generation (RAG) chatbot that answers questions based on **Amazon customer reviews**.
 
@@ -16,7 +16,7 @@ The chatbot answers **strictly from reviews** and says "I don't know" if the ans
 
 ---
 
-## 🚀 Features
+##  Features
 
 ✔ Chatbot interface using Gradio  
 ✔ Connects to Supabase PostgreSQL database  
@@ -29,7 +29,7 @@ The chatbot answers **strictly from reviews** and says "I don't know" if the ans
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 pronew/
 │── app.py # main gradio chatbot app
@@ -41,11 +41,11 @@ pronew/
 
 ---
 
-## 🔑 Environment Variables (.env)
+##  Environment Variables (.env)
 
 Create a `.env` file and add:
 
-## 🧠 How It Works
+##  How It Works
 
 1. Loads Amazon review data from PostgreSQL  
 2. Splits text into chunks  
@@ -70,31 +70,10 @@ You will get a Gradio link like:
 
 http://127.0.0.1:7860
 
----
-
-## ☁️ Deployment Options
-
-You can deploy to:
-
-- Google Cloud Run  
-- HuggingFace Spaces  
-- Azure App Service  
-- Railway / Render  
-
-(ask and I can provide step-by-step)
 
 ---
 
-## 🛡️ Security Notes
-
-- Never commit `.env`
-- Rotate keys if leaked
-- Use SSL for database connections
-- Restrict DB access IPs
-
----
-
-## 🙌 Acknowledgements
+##  Acknowledgements
 
 - LangChain  
 - Azure OpenAI  
@@ -103,7 +82,7 @@ You can deploy to:
 
 ---
 
-## 📌 Future Improvements
+##  Future Improvements
 
 - Add sentiment-specific Q&A  
 - Add review upload option  
@@ -113,7 +92,7 @@ You can deploy to:
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Keerthika**  
 Final-year student — Machine Learning & LLM projects
